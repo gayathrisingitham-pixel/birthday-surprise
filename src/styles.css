@@ -1,0 +1,32 @@
+*{box-sizing:border-box}body{margin:0;font:500 16px/1.5 Nunito,sans-serif;color:#6b2745;background:#ffe3ee}
+.app{min-height:100vh;padding:60px 16px 110px;text-align:center;background:repeating-linear-gradient(90deg,#ff9ec21f 0 24px,transparent 0 48px),repeating-linear-gradient(#ff9ec21f 0 24px,transparent 0 48px),#fff5f9}
+.p1,.p5{background-color:#f4eaff}.p3{background-color:#ffd9e8}.p4{background-color:#fff0f5}.p6{background-color:#ecdcff}
+main{max-width:760px;margin:auto;position:relative;animation:in .5s}
+h1,h2,h3{font-family:'Gochi Hand',cursive;color:#c2336b;line-height:1.15;margin:.6em 0}h1{font-size:clamp(2rem,8vw,3.4rem)}h2{font-size:2rem}
+.note,.edit,figure,footer{font-family:Gaegu,cursive;font-size:1.25rem}
+button{font:800 1rem Nunito,sans-serif;border:2px solid #d9497f;background:#d9497f;color:#fff;border-radius:30px;padding:10px 20px;margin:5px;cursor:pointer;box-shadow:0 4px #a92e60}
+button:active{transform:translateY(3px);box-shadow:none}button.soft{background:#fff;color:#a92e60}.wide{display:block;width:100%;margin:10px 0}
+button.right{background:#3d8b63}button.wrong{background:#8a5a9e;animation:shake .4s}
+.card,.note,.paper{background:#fff;border:2px dashed #f29bbd;border-radius:20px;padding:18px;margin:16px auto;animation:in .4s}
+.music{position:fixed;top:8px;right:8px;z-index:5;font-size:.8rem}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;overflow-x:auto;background:#fff;padding:8px;z-index:5}nav button{flex:none;font-size:.8rem;box-shadow:none}nav button[aria-current=true]{background:#7b4bb0;border-color:#7b4bb0}
+.gallery,.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+figure{margin:0;background:#fff;padding:12px;box-shadow:0 8px 20px #a92e6033;transform:rotate(-3deg);position:relative}figure:nth-child(even){transform:rotate(3deg);border-radius:18px;border:4px dotted #c7a5ee}figure:before{content:'🎀';position:absolute;top:-16px;left:45%;z-index:1}
+.photo img,.empty{width:100%;aspect-ratio:1;object-fit:cover;cursor:zoom-in}.empty{background:#ffe3ee;display:grid;place-content:center}.swap{display:block;font:800 .75rem Nunito;text-decoration:underline;cursor:pointer}
+.edit{white-space:pre-wrap;outline-color:#c7a5ee;min-height:1.5em}
+.lightbox{position:fixed;inset:0;background:#4a1530e6;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}.lightbox img{max-width:100%;max-height:80vh;border:10px solid #fff}
+.hero{max-width:340px;margin:auto}
+.gift{width:160px;margin:40px auto 20px;animation:bob 2s infinite}.gift span{display:block;background:linear-gradient(90deg,#f58ab5 42%,#fff 42% 58%,#f58ab5 58%)}.lid{height:40px;border-radius:8px;font-size:3rem;line-height:0;transition:.7s}.box{height:110px;margin:0 10px}.open .lid{transform:translate(60px,-60px) rotate(35deg)}.open{animation:none}
+.cake{width:280px;margin:50px auto 30px}.candles{display:flex;justify-content:center;gap:22px}.candle{width:9px;height:45px;background:repeating-linear-gradient(45deg,#fff 0 5px,#c7a5ee 5px 10px);position:relative}
+.flame{position:absolute;bottom:45px;left:-4px;width:17px;height:25px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(#fff 20%,#ffd45c 50%,#ff8a3d);box-shadow:0 0 20px 7px #ffc14d99;animation:flick .2s infinite alternate}
+.smoke{position:absolute;bottom:45px;left:-8px;animation:smoke 2s forwards}
+.tier{margin:auto;height:65px;border-radius:16px 16px 4px 4px;background:linear-gradient(#fff 0 18px,#ffb3d0 18px);padding-top:22px}.t1{width:170px}.t2{width:220px;background:linear-gradient(#fff 0 18px,#dcc4f7 18px)}.t3{width:280px}.plate{height:12px;background:#c2336b;border-radius:50%}.party{animation:bob .6s 6}
+.sky{position:relative;height:340px;background:#f4eaff;border-radius:16px;overflow:hidden;touch-action:none}.sky span{position:absolute;transform:translateX(-50%);font-size:2rem}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:360px;margin:auto}.grid button{aspect-ratio:1;padding:0;font-size:1.7rem;border-radius:14px}
+.envelope{display:block;margin:20px auto;width:260px;height:170px;border-radius:8px;background:linear-gradient(160deg,transparent 49.5%,#ffc2da 50%) left/50% 100% no-repeat,linear-gradient(200deg,transparent 49.5%,#ffc2da 50%) right/50% 100% no-repeat,#f58ab5;font-size:3rem}
+.paper{text-align:left;line-height:28px;background:repeating-linear-gradient(#fffdf8 0 27px,#f7c6da 28px);animation:unfold .8s;transform-origin:top}
+.loves{display:flex;flex-wrap:wrap;justify-content:center}.heart{width:120px;height:110px;padding:8px;font-size:.85rem;border:0;border-radius:0;box-shadow:none;clip-path:polygon(50% 100%,5% 55%,0 28%,12% 6%,32% 0,50% 14%,68% 0,88% 6%,100% 28%,95% 55%)}.heart.seen{background:#7b4bb0}
+footer{margin-top:30px}
+.confetti,.floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden}.confetti{z-index:4}.confetti i{position:absolute;top:-40px;animation:fall 3s ease-in forwards}.floaties i{position:absolute;bottom:-40px;font-size:1.6rem;opacity:.35;animation:rise 18s linear infinite}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}@keyframes rise{to{transform:translateY(-110vh)}}@keyframes bob{50%{transform:translateY(-10px)}}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}@keyframes flick{to{transform:scale(.85,1.1) rotate(5deg)}}@keyframes smoke{to{transform:translateY(-50px) scale(1.8);opacity:0}}@keyframes unfold{from{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}.floaties{display:none}}
